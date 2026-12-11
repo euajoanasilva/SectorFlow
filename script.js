@@ -127,6 +127,10 @@ if (botaoTroca) {
     const novaOrdem = document.querySelectorAll("#demo-standings [data-swap-row]");
     novaOrdem.forEach((linha, i) => {
       linha.querySelector(".pos-block").textContent = String(i + 1);
+      // O GAP é em relação ao líder: quem lidera mostra "—" e o
+      // segundo colocado mostra o gap, nos dois sentidos da troca.
+      const gap = linha.querySelector("[data-gap-cell]");
+      if (gap) gap.textContent = i === 0 ? "—" : "+4.210";
     });
     // Quem subiu ganhou posição; quem desceu perdeu.
     const ganhou = novaOrdem[0], perdeu = novaOrdem[1];
