@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SectorFlowOverley — Atualizações do overlay para Le Mans Ultimate</title>
+<meta name="description" content="Site oficial de atualizações do SectorFlowOverley, overlay de telemetria para Le Mans Ultimate no Windows. Veja a versão atual, as novidades de cada atualização e baixe o programa.">
+<meta name="theme-color" content="#050b14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SectorFlowOverley — Atualizações">
+<meta property="og:description" content="Overlay de telemetria para Le Mans Ultimate. Versão atual, novidades e download do SectorFlowOverley.">
+<meta property="og:url" content="https://euajoanasilva.github.io/SectorFlow/">
+<link rel="canonical" href="https://euajoanasilva.github.io/SectorFlow/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#inicio" aria-label="SectorFlowOverley — início">
+      <img src="favicon.svg" alt="" width="36" height="36">
+      <span>SectorFlow<strong>Overley</strong></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="nav" aria-label="Navegação principal">
+      <a href="#atualizacoes">Atualizações</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#download">Download</a>
+      <a href="#instalar">Como instalar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Overlay de telemetria · Le Mans Ultimate · Windows</p>
+        <h1>SectorFlowOverley</h1>
+        <p class="lead">Informações da corrida em janelas transparentes sobre a tela: classificação, delta, mapa, bandeiras, clima, pneus, combustível e muito mais — cada widget configurável do seu jeito.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/RomarioSantos-Oficial/SectorFlowOverley/releases" target="_blank" rel="noopener">Baixar a versão <span data-versao-atual>1.3</span></a>
+          <a class="btn btn-ghost" href="#atualizacoes">Ver as novidades</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>Versão atual</strong><span data-versao-atual>1.3</span></li>
+          <li><strong>Plataforma</strong><span>Windows 10/11 x64</span></li>
+          <li><strong>Idiomas</strong><span>8, incluindo pt-BR</span></li>
+        </ul>
+      </div>
+      <div class="hero-panel" aria-hidden="true">
+        <div class="panel-head"><span class="dot dot-green"></span> Sessão ao vivo <span class="panel-tag">LMU</span></div>
+        <div class="panel-row"><span>Standings</span><span class="bar"><i style="width:92%"></i></span></div>
+        <div class="panel-row"><span>Delta</span><span class="bar bar-gain"><i style="width:68%"></i></span></div>
+        <div class="panel-row"><span>Mapa e radar</span><span class="bar"><i style="width:81%"></i></span></div>
+        <div class="panel-row"><span>Clima e pneus</span><span class="bar bar-warn"><i style="width:57%"></i></span></div>
+        <div class="panel-row"><span>Fuel Time</span><span class="bar"><i style="width:74%"></i></span></div>
+        <div class="panel-foot">Widgets configuráveis · Modo edição com F11</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="atualizacoes">
+    <div class="wrap">
+      <p class="eyebrow">Histórico de versões</p>
+      <h2>Atualizações do SectorFlowOverley</h2>
+      <p class="section-lead">Tudo o que mudou em cada versão, da mais recente para a mais antiga. Ao abrir, o programa também avisa no rodapé do menu quando há uma versão nova.</p>
+      <div id="lista-atualizacoes" class="timeline" aria-live="polite">
+        <p class="loading">Carregando atualizações…</p>
+      </div>
+      <noscript><p class="notice">Ative o JavaScript para ver a lista de atualizações aqui, ou leia o histórico completo no <a href="https://github.com/RomarioSantos-Oficial/SectorFlowOverley/releases" target="_blank" rel="noopener">GitHub</a>.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="recursos">
+    <div class="wrap">
+      <p class="eyebrow">O que ele faz</p>
+      <h2>Recursos e widgets</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Standings e Relative</h3>
+          <p>Classificação completa e carros ao redor, com categorias, gaps, tempos, pneus, pit, penalidades e badges. Larguras de coluna reais do editor, animação de troca de posição e aba Pit própria.</p>
+        </article>
+        <article class="card">
+          <h3>Delta</h3>
+          <p>Ganho e perda contra a sua melhor volta na mesma pista, mesmo carro/categoria e mesma posição da pista, pelo método do TinyPedal. Cabeçalho, setores, histórico e anúncio de volta mais rápida, cada parte opcional.</p>
+        </article>
+        <article class="card">
+          <h3>Mapa, flags e radar</h3>
+          <p>Pista pré-renderizada com carros suaves na cor da categoria, número azul ao sair do box, bolinha amarela no causador da bandeira amarela e bandeira azul só com o sinal oficial do jogo.</p>
+        </article>
+        <article class="card">
+          <h3>Clima, pneus e estratégia</h3>
+          <p>Previsão e condições da pista, desgaste e temperaturas dos pneus, bateria, danos, Fuel Time com o fator limitante do pit, Driver Panel, Lap Timer e telemetria dos pedais com destaque de TC e ABS.</p>
+        </article>
+        <article class="card">
+          <h3>Temas e idiomas</h3>
+          <p>Quatro temas uniformes para menu, editores e widgets, com Alto contraste como padrão e troca imediata sem apagar o layout salvo. Interface completa em 8 idiomas.</p>
+        </article>
+        <article class="card">
+          <h3>Rede, OBS e streamer</h3>
+          <p>Na mesma rede, outro computador pega os widgets para a transmissão no OBS e o celular vira uma tela extra. A proteção para streamer esconde o setup enquanto você está na garagem.</p>
+        </article>
+      </div>
+      <p class="notice">O SectorFlowOverley é um programa em fase beta, feito exclusivamente para o Le Mans Ultimate. Teste antes de corridas oficiais.</p>
+    </div>
+  </section>
+
+  <section class="section" id="download">
+    <div class="wrap">
+      <p class="eyebrow">Download</p>
+      <h2>Baixe o SectorFlowOverley <span data-versao-atual>1.3</span></h2>
+      <p class="section-lead">O download é gratuito e fica nas páginas oficiais do projeto. Há instalador para Windows e versão portátil em ZIP; as dependências já acompanham o pacote, sem precisar instalar Python.</p>
+      <div class="download-grid">
+        <a class="download-card" href="https://github.com/RomarioSantos-Oficial/SectorFlowOverley/releases" target="_blank" rel="noopener">
+          <strong>GitHub Releases</strong>
+          <span>Instalador e versão portátil da versão mais recente, com as notas de atualização.</span>
+          <span class="download-cta">Abrir releases →</span>
+        </a>
+        <a class="download-card" href="https://www.overtake.gg/downloads/sector-flow-overley.89265/updates" target="_blank" rel="noopener">
+          <strong>Overtake</strong>
+          <span>Página do SectorFlowOverley na comunidade de sim racing, com o histórico de updates.</span>
+          <span class="download-cta">Abrir no Overtake →</span>
+        </a>
+        <a class="download-card" href="https://discord.gg/DjypU6yAEx" target="_blank" rel="noopener">
+          <strong>Discord</strong>
+          <span>Comunidade e suporte do projeto, para dúvidas, sugestões e relatos de problema.</span>
+          <span class="download-cta">Entrar no Discord →</span>
+        </a>
+      </div>
+      <div class="req">
+        <h3>Requisitos</h3>
+        <ul>
+          <li>Windows 10 ou 11 x64</li>
+          <li>Le Mans Ultimate instalado</li>
+          <li>Aproximadamente 700 MB livres após a instalação</li>
+          <li>LMU e SectorFlowOverley executados no mesmo usuário do Windows</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="instalar">
+    <div class="wrap">
+      <p class="eyebrow">Primeiros passos</p>
+      <h2>Como instalar e atualizar</h2>
+      <div class="steps-grid">
+        <article class="card">
+          <h3>Instalação</h3>
+          <ol>
+            <li>Baixe o instalador da versão atual nas releases oficiais.</li>
+            <li>Feche versões antigas pela bandeja do Windows: botão direito no ícone e <strong>Sair</strong>.</li>
+            <li>Execute o instalador e escolha <strong>Português Brasileiro</strong> ou English.</li>
+            <li>Avance pelas telas, escolha os atalhos e conclua.</li>
+            <li>Abra o SectorFlowOverley pelo Menu Iniciar, entre numa sessão do LMU e ative os widgets desejados.</li>
+            <li>Use o <strong>Modo edição</strong> (tecla F11) para mover, redimensionar e configurar. Desligue antes de dirigir.</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>Atualização</h3>
+          <ol>
+            <li>Não desinstale a versão anterior.</li>
+            <li>Feche o programa pela bandeja e execute o instalador novo por cima da instalação atual.</li>
+            <li>Suas configurações, idioma, layout e arquivo pessoal de voltas são preservados.</li>
+          </ol>
+          <p>Na versão portátil, feche o programa, apague a pasta antiga e extraia o ZIP novo. As configurações pessoais continuam preservadas.</p>
+          <p class="tutorial-links">
+            <a href="https://youtu.be/I0Sa4QWQSQ8" target="_blank" rel="noopener">Tutorial de instalação em vídeo</a> ·
+            <a href="https://www.youtube.com/watch?v=GE7fUCX6NOY" target="_blank" rel="noopener">Tutorial de configuração em vídeo</a>
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="brand footer-brand"><img src="favicon.svg" alt="" width="28" height="28"><span>SectorFlow<strong>Overley</strong></span></p>
+      <p class="footer-note">Overlay de telemetria para Le Mans Ultimate. Este projeto não é afiliado, patrocinado ou aprovado pelos responsáveis pelo Le Mans Ultimate.</p>
+    </div>
+    <nav class="footer-links" aria-label="Links do projeto">
+      <a href="https://github.com/RomarioSantos-Oficial/SectorFlowOverley" target="_blank" rel="noopener">Repositório principal</a>
+      <a href="https://github.com/RomarioSantos-Oficial/SectorFlowOverley/releases" target="_blank" rel="noopener">Releases</a>
+      <a href="https://www.overtake.gg/downloads/sector-flow-overley.89265/updates" target="_blank" rel="noopener">Overtake</a>
+      <a href="https://discord.gg/DjypU6yAEx" target="_blank" rel="noopener">Discord</a>
+      <a href="#atualizacoes">Atualizações</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">© <span id="ano">2026</span> SectorFlowOverley · Site de atualizações do projeto</div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
