@@ -107,3 +107,59 @@ if (demoStage) {
   interruptores.forEach((input) => input.addEventListener("change", atualizarWidgets));
   atualizarWidgets();
 }
+
+// Troca de posição na demonstração, como no programa: linhas trocam de
+// lugar com transição suave e o bloco da posição muda de cor por 3s
+// (ganho verde / perda vermelha, entrada rápida e saída suave).
+const botaoTroca = document.getElementById("simular-troca");
+if (botaoTroca) {
+  const reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let trocando = false;
+  botaoTroca.addEventListener("click", () => {
+    if (trocando) return;
+    const linhas = document.querySelectorAll("#demo-standings [data-swap-row]");
+    if (linhas.length < 2) return;
+    trocando = true;
+    const [a, b] = linhas;
+    const topoA = a.getBoundingClientRect().top;
+    const topoB = b.getBoundingClientRect().top;
+    a.parentNode.insertBefore(b, a);
+    const novaOrdem = document.querySelectorAll("#demo-standings [data-swap-row]");
+    novaOrdem.forEach((linha, i) => {
+      linha.querySelector(".pos-block").textContent = String(i + 1);
+    });
+    // Quem subiu ganhou posição; quem desceu perdeu.
+    const ganhou = novaOrdem[0], perdeu = novaOrdem[1];
+    const pintar = (linha, classe, seta, classeSeta) => {
+      const bloco = linha.querySelector(".pos-block");
+      const mudanca = linha.querySelector(".change-cell");
+      bloco.classList.remove("pos-fade");
+      bloco.classList.add(classe);
+      if (mudanca) { mudanca.textContent = seta; mudanca.className = "change-cell " + classeSeta; }
+      setTimeout(() => bloco.classList.add("pos-fade"), 2200);
+      setTimeout(() => {
+        bloco.classList.remove(classe, "pos-fade");
+        if (mudanca) { mudanca.textContent = "—"; mudanca.className = "change-cell"; }
+      }, 3000);
+    };
+    pintar(ganhou, "pos-gain", "▲ 1", "change-up");
+    pintar(perdeu, "pos-loss", "▼ 1", "change-down");
+    if (!reduzMovimento.matches) {
+      const dy = topoB - topoA;
+      ganhou.style.transform = "translateY(" + dy + "px)";
+      perdeu.style.transform = "translateY(" + (-dy) + "px)";
+      requestAnimationFrame(() => {
+        [ganhou, perdeu].forEach((linha) => {
+          linha.style.transition = "transform .45s ease";
+          linha.style.transform = "";
+        });
+        setTimeout(() => {
+          [ganhou, perdeu].forEach((linha) => { linha.style.transition = ""; });
+          trocando = false;
+        }, 500);
+      });
+    } else {
+      trocando = false;
+    }
+  });
+}

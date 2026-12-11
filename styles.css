@@ -243,3 +243,57 @@ h3{font-size:1.12rem;margin:0 0 10px}
   .demo-stage,.switch-track,.switch-track::after,.tutorial-card{transition:none}
   .tutorial-card:hover{transform:none}
 }
+
+/* Galeria separada por tipo e marcas por categoria */
+.gallery-logo-row{grid-template-columns:minmax(220px,420px);justify-content:center;margin-bottom:8px}
+.gallery-group{margin-top:38px}
+.gallery-group>h3{font-size:1.35rem;margin:0 0 6px}
+.gallery-group>p{color:var(--muted);margin:0 0 18px;max-width:46rem}
+.gallery-compact{grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery-compact .gallery-item{min-height:150px;padding:16px}
+.gallery-compact .gallery-item img{max-height:96px}
+.flag-item img{width:72px;border-radius:4px;border:1px solid var(--line)}
+.race-flags{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.race-flag{font-weight:900;padding:10px 18px;border-radius:10px}
+.checkered{margin:0;display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:800}
+.checkered img{width:64px;height:auto;border-radius:6px;background:#fff;padding:4px}
+.brand-category{margin-top:22px}
+.brand-category h4{display:flex;align-items:center;gap:10px;font-size:1.05rem;margin:0 0 12px;text-transform:uppercase;letter-spacing:.06em}
+.cat-dot{display:inline-block;width:14px;height:14px;border-radius:4px;flex:none;vertical-align:-2px;margin-right:8px}
+.brand-category h4 .cat-dot{margin-right:0}
+.brand-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:14px}
+.brand-item{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 10px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+.brand-item img{width:64px;height:64px;object-fit:contain;background:#fff;border-radius:10px;padding:6px}
+.brand-item figcaption{display:flex;flex-direction:column;gap:2px}
+.brand-item figcaption strong{font-size:.95rem}
+.brand-item figcaption span{color:var(--muted);font-size:.82rem}
+
+/* Demonstração: logos, posição e transição como no programa */
+.widget-wide{grid-column:1/-1}
+.table-scroll{overflow-x:auto}
+.pos-block{display:inline-grid;place-items:center;min-width:34px;height:30px;padding:0 6px;border-radius:7px;background:var(--pos-bg,#333);color:#fff;font-weight:900;transition:background-color .2s ease}
+.pos-block.pos-gain{background:#00a85e}
+.pos-block.pos-loss{background:#d92b38}
+.pos-block.pos-fade{transition:background-color .8s ease}
+.change-cell{font-weight:900;white-space:nowrap}
+.change-up{color:#00c853}.change-down{color:#ff3b45}
+.cat-row td{text-align:left!important;font-weight:900;letter-spacing:.08em;background:rgba(255,255,255,.06)}
+.brand-cell{display:inline-grid;place-items:center;background:#fff;border-radius:8px;padding:3px}
+.brand-cell img{width:38px;height:38px;object-fit:contain;display:block}
+.widget-table td>img{width:30px;height:30px;object-fit:contain;vertical-align:middle}
+.widget-table td>img[alt^="Bandeira"]{width:30px;height:auto;border-radius:3px}
+.swap-btn{font:inherit;font-weight:800;cursor:pointer;border:1px solid var(--d-accent);background:transparent;color:var(--d-text);border-radius:999px;padding:6px 14px;margin-left:8px}
+.swap-btn:hover{background:var(--d-accent);color:#111}
+.swap-btn:focus-visible{outline:3px solid var(--d-accent);outline-offset:3px}
+.relative-list li{grid-template-columns:auto auto auto 1fr auto auto}
+.relative-list li>img{width:28px;height:auto;border-radius:3px}
+.relative-list .brand-cell img{width:30px;height:30px}
+@media (max-width:900px){.gallery-compact{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+  .gallery-compact{grid-template-columns:repeat(2,1fr)}
+  .relative-list li{grid-template-columns:auto auto 1fr auto}
+  .relative-list li>img,.relative-list .brand-cell{display:none}
+  .widget-table th:nth-child(5),.widget-table td:nth-child(5){display:table-cell}
+  .widget-table th:nth-child(4),.widget-table td:nth-child(4){display:none}
+}
+@media (prefers-reduced-motion:reduce){.pos-block{transition:none}}
