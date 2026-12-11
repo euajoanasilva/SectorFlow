@@ -317,6 +317,10 @@ h3{font-size:1.12rem;margin:0 0 10px}
 @media (max-width:900px){.shot-grid{grid-template-columns:1fr}}
 
 /* Mini tutorial guiado */
+.mini-gif{margin:0 auto 28px;max-width:960px;text-align:center}
+.mini-gif img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#000}
+.mini-gif figcaption{color:var(--muted);margin-top:12px}
+.mini-gif figcaption strong{color:var(--text)}
 .mini-steps{display:grid;gap:18px}
 .mini-step{display:grid;grid-template-columns:52px 1fr;gap:18px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
 .mini-step-num{margin:0;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:1.15rem;color:#02141f;background:linear-gradient(135deg,var(--cyan),var(--blue))}

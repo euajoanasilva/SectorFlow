@@ -27,7 +27,9 @@ Cada item do menu carrega a sua própria página:
   de edição, tiradas das notas das releases oficiais
   (RomarioSantos-Oficial/SectorFlowOverley), referenciadas pelas URLs
   estáveis `github.com/user-attachments/assets/...` das releases.
-- `tutoriais.html` — mini tutorial guiado de instalação e configuração
+- `tutoriais.html` — mini tutorial em GIF
+  (`sectorflowoverley-mini-tutorial.gif`, 1min24s em loop, acima do
+  passo a passo), mini tutorial guiado de instalação e configuração
   com capturas reais, e os vídeos oficiais do projeto.
 - `download.html` — download pelas páginas oficiais, requisitos e como
   instalar e atualizar.
@@ -37,7 +39,10 @@ Cada item do menu carrega a sua própria página:
 As imagens do programa são referenciadas por URL pública (repositório
 euajoanasilva/SectorFlowOverley, pasta `images/`, e capturas das
 releases oficiais), sem cópia binária aqui: o envio pelo conector do
-GitHub aceita só arquivos de texto UTF-8.
+GitHub aceita só arquivos de texto UTF-8. Única exceção:
+`sectorflowoverley-mini-tutorial.gif` fica na raiz do repositório,
+enviado pela interface web do GitHub — não apague esse arquivo em
+pushes de snapshot (ele não está na cópia local de trabalho).
 
 ## Arquivos de apoio
 
