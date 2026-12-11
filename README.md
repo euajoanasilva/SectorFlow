@@ -27,13 +27,18 @@ Cada item do menu carrega a sua própria página:
   de edição, tiradas das notas das releases oficiais
   (RomarioSantos-Oficial/SectorFlowOverley), referenciadas pelas URLs
   estáveis `github.com/user-attachments/assets/...` das releases.
-- `tutoriais.html` — mini tutorial em GIF
+- `tutoriais.html` — vídeos oficiais do projeto com a capa real de
+  cada vídeo e player incorporado do YouTube (youtube-nocookie, só
+  carrega ao apertar o play), mini tutorial em GIF
   (`sectorflowoverley-mini-tutorial.gif`, 1min24s em loop, acima do
-  passo a passo), mini tutorial guiado de instalação e configuração
-  com capturas reais, e os vídeos oficiais do projeto.
+  passo a passo) e mini tutorial guiado de instalação e configuração
+  com capturas reais.
 - `download.html` — download pelas páginas oficiais, requisitos e como
   instalar e atualizar.
 - `termos.html` — Termos de Serviço.
+- `desenvolvedores.html` — desenvolvedores do projeto (Romario,
+  desenvolvedor principal, e Joana), com foto de perfil do GitHub e
+  links das redes sociais de cada um.
 - `404.html` — página de erro.
 
 As imagens do programa são referenciadas por URL pública (repositório
@@ -58,7 +63,9 @@ pushes de snapshot (ele não está na cópia local de trabalho).
 - `favicon.svg` — ícone do site.
 
 Sem dependências nem etapa de build: é só HTML, CSS e JavaScript puro.
-O site não usa cookies, analytics nem rastreamento.
+O site não usa cookies, analytics nem rastreamento; o player do
+YouTube na página de Tutoriais só carrega quando a pessoa aperta o
+play na capa do vídeo.
 
 ## Cache do CSS/JS (importante)
 

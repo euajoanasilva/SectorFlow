@@ -190,3 +190,21 @@ if (botaoTroca) {
     }
   });
 }
+
+// Tutoriais: a capa do vídeo só vira player incorporado do YouTube
+// (youtube-nocookie) quando a pessoa aperta o play, para a página
+// carregar leve e sem o player antes da hora.
+document.querySelectorAll("[data-youtube-id]").forEach((capa) => {
+  capa.addEventListener("click", () => {
+    const iframe = document.createElement("iframe");
+    iframe.className = "video-frame";
+    iframe.src = "https://www.youtube-nocookie.com/embed/" +
+      encodeURIComponent(capa.dataset.youtubeId) + "?autoplay=1&rel=0";
+    iframe.title = capa.dataset.youtubeTitle || "Vídeo do YouTube";
+    iframe.allow = "accelerometer; autoplay; encrypted-media; picture-in-picture; web-share";
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    capa.replaceWith(iframe);
+    iframe.focus();
+  });
+});
