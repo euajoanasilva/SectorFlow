@@ -17,10 +17,10 @@ a:hover{color:#7fe3f7}
 .skip-link:focus{left:12px;top:12px}
 
 .topbar{position:sticky;top:0;z-index:40;background:rgba(5,11,20,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;max-width:1340px}
-.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-size:1.1rem;letter-spacing:.02em;white-space:nowrap;flex:none}
+.topbar-inner{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:16px;min-height:64px;max-width:1340px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-size:1.1rem;letter-spacing:.02em;white-space:nowrap;flex:0 0 auto}
 .brand strong{color:var(--cyan);font-weight:800}
-.nav{display:flex;gap:4px;flex-wrap:nowrap}
+.nav{display:flex;gap:4px;flex-wrap:nowrap;flex:0 1 auto;min-width:0}
 .nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:10px;font-weight:600;font-size:.96rem;white-space:nowrap}
 .nav a:hover{color:var(--text);background:var(--panel2)}
 .nav-toggle{display:none;background:var(--panel2);color:var(--text);border:1px solid var(--line);

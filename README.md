@@ -77,6 +77,19 @@ dos visitantes pode continuar usando o CSS/JS antigo em cache com o
 HTML novo, e a página aparece quebrada (foi o que aconteceu com a seção
 de demonstração em 11/12/2026).
 
+Além disso, o CSS crítico do topo/menu (regras essenciais de
+`.topbar`, `.topbar-inner`, `.brand`, `.nav`, `.nav-toggle` e o
+breakpoint do botão Menu em ≤1120px) é **duplicado inline no `<head>`
+de cada página, de propósito**, logo depois do link do `styles.css`,
+com seletores mais específicos que vencem regras antigas de
+`.wrap`/`.topbar-inner`/`.nav` vindas de um `styles.css` em cache.
+Assim o menu fica em uma linha só no desktop mesmo se o CSS externo
+vier antigo (foi o que aconteceu em 11/12/2026: algumas páginas
+quebravam o menu em duas linhas e outras não, conforme o cache).
+Ao mudar o visual do topo, atualize **os dois lugares** — `styles.css`
+e o bloco inline das 9 páginas — mantendo os valores iguais, e suba a
+versão das referências como acima.
+
 ## Links oficiais do projeto
 
 - Repositório principal: https://github.com/RomarioSantos-Oficial/SectorFlowOverley
