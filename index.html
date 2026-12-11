@@ -11,7 +11,9 @@
 <meta property="og:description" content="Overlay de telemetria para Le Mans Ultimate. Versão atual, novidades e download do SectorFlowOverley.">
 <meta property="og:url" content="https://euajoanasilva.github.io/SectorFlow/">
 <link rel="canonical" href="https://euajoanasilva.github.io/SectorFlow/">
+<link rel="icon" href="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logo/Logo.png" type="image/png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logo/Logo.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,15 +21,16 @@
 <header class="topbar">
   <div class="wrap topbar-inner">
     <a class="brand" href="#inicio" aria-label="SectorFlowOverley — início">
-      <img src="favicon.svg" alt="" width="36" height="36">
+      <img class="brand-logo" src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logo/Logo.png" alt="" width="44" height="39">
       <span>SectorFlow<strong>Overley</strong></span>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" class="nav" aria-label="Navegação principal">
       <a href="#atualizacoes">Atualizações</a>
-      <a href="#recursos">Recursos</a>
+      <a href="#demonstracao">Demonstração</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#tutoriais">Tutoriais</a>
       <a href="#download">Download</a>
-      <a href="#instalar">Como instalar</a>
     </nav>
   </div>
 </header>
@@ -49,14 +52,19 @@
           <li><strong>Idiomas</strong><span>8, incluindo pt-BR</span></li>
         </ul>
       </div>
-      <div class="hero-panel" aria-hidden="true">
-        <div class="panel-head"><span class="dot dot-green"></span> Sessão ao vivo <span class="panel-tag">LMU</span></div>
-        <div class="panel-row"><span>Standings</span><span class="bar"><i style="width:92%"></i></span></div>
-        <div class="panel-row"><span>Delta</span><span class="bar bar-gain"><i style="width:68%"></i></span></div>
-        <div class="panel-row"><span>Mapa e radar</span><span class="bar"><i style="width:81%"></i></span></div>
-        <div class="panel-row"><span>Clima e pneus</span><span class="bar bar-warn"><i style="width:57%"></i></span></div>
-        <div class="panel-row"><span>Fuel Time</span><span class="bar"><i style="width:74%"></i></span></div>
-        <div class="panel-foot">Widgets configuráveis · Modo edição com F11</div>
+      <div class="hero-visual">
+        <figure class="logo-card">
+          <img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logo/Logo.png" alt="Logo oficial do SectorFlowOverley: símbolo azul em forma de S com o texto Sector Flow Overlay" width="634" height="556">
+          <figcaption>Logo oficial do programa</figcaption>
+        </figure>
+        <div class="hero-panel" aria-hidden="true">
+          <div class="panel-head"><span class="dot dot-green"></span> Sessão ao vivo <span class="panel-tag">LMU</span></div>
+          <div class="panel-row"><span>Standings</span><span class="bar"><i style="width:92%"></i></span></div>
+          <div class="panel-row"><span>Delta</span><span class="bar bar-gain"><i style="width:68%"></i></span></div>
+          <div class="panel-row"><span>Mapa e radar</span><span class="bar"><i style="width:81%"></i></span></div>
+          <div class="panel-row"><span>Clima e pneus</span><span class="bar bar-warn"><i style="width:57%"></i></span></div>
+          <div class="panel-foot">Widgets configuráveis · Modo edição com F11</div>
+        </div>
       </div>
     </div>
   </section>
@@ -107,7 +115,130 @@
     </div>
   </section>
 
-  <section class="section" id="download">
+
+  <section class="section" id="demonstracao">
+    <div class="wrap">
+      <p class="eyebrow">Teste aqui mesmo</p>
+      <h2>Demonstração de configuração</h2>
+      <p class="section-lead">Uma prévia ilustrativa rodando no próprio site: troque o tema e ligue ou desligue os widgets para sentir como a configuração funciona no programa. Os temas e as cores de categoria, ganho/perda e bandeiras são os reais do SectorFlowOverley; os pilotos e tempos são fictícios, sem dados ao vivo do jogo. Isto não é o overlay real.</p>
+      <div class="demo-controls">
+        <fieldset class="demo-group">
+          <legend>Tema</legend>
+          <div class="theme-buttons" role="radiogroup" aria-label="Tema da demonstração">
+            <button type="button" class="theme-btn" role="radio" aria-checked="true" data-theme-btn="alto_contraste">Alto contraste <span>(padrão)</span></button>
+            <button type="button" class="theme-btn" role="radio" aria-checked="false" data-theme-btn="sectorflow_dark">SectorFlow Dark</button>
+            <button type="button" class="theme-btn" role="radio" aria-checked="false" data-theme-btn="broadcast">Broadcast</button>
+            <button type="button" class="theme-btn" role="radio" aria-checked="false" data-theme-btn="minimalista">Minimalista</button>
+          </div>
+        </fieldset>
+        <fieldset class="demo-group">
+          <legend>Widgets</legend>
+          <div class="switches">
+            <label class="switch"><input type="checkbox" data-widget-toggle="standings" checked><span class="switch-track" aria-hidden="true"></span>Standings</label>
+            <label class="switch"><input type="checkbox" data-widget-toggle="relative" checked><span class="switch-track" aria-hidden="true"></span>Relative</label>
+            <label class="switch"><input type="checkbox" data-widget-toggle="delta" checked><span class="switch-track" aria-hidden="true"></span>Delta</label>
+            <label class="switch"><input type="checkbox" data-widget-toggle="clima" checked><span class="switch-track" aria-hidden="true"></span>Clima</label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="demo-stage" id="demo-stage" data-theme="alto_contraste">
+        <p class="demo-flag" data-demo-flag><span class="flag-chip flag-yellow">Bandeira amarela</span><span class="flag-chip flag-blue">Bandeira azul</span><span class="flag-chip flag-green">Bandeira verde</span></p>
+        <div class="demo-grid">
+          <article class="widget" data-widget="standings" aria-label="Prévia ilustrativa do widget Standings">
+            <header class="widget-head">Standings <span>RACE</span></header>
+            <table class="widget-table">
+              <thead><tr><th scope="col">Pos</th><th scope="col">Piloto</th><th scope="col">Cat</th><th scope="col">Gap</th><th scope="col">Best</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td class="driver">A. Piloto</td><td><span class="cat cat-hypercar">HYP</span></td><td>—</td><td class="best-lap">3:24.118</td></tr>
+                <tr><td>2</td><td class="driver">B. Piloto</td><td><span class="cat cat-hypercar">HYP</span></td><td>+4.210</td><td>3:24.402</td></tr>
+                <tr class="player-row"><td>7</td><td class="driver">Você</td><td><span class="cat cat-lmp2">LMP2</span></td><td>+38.905</td><td>3:36.771</td></tr>
+                <tr><td>12</td><td class="driver">C. Piloto</td><td><span class="cat cat-gt3">GT3</span></td><td>+1:12.340</td><td>3:52.990</td></tr>
+              </tbody>
+            </table>
+          </article>
+          <article class="widget" data-widget="relative" aria-label="Prévia ilustrativa do widget Relative">
+            <header class="widget-head">Relative <span>± volta</span></header>
+            <ul class="relative-list">
+              <li><span class="rel-lapping">D. Piloto</span><span>vai dar volta em você</span><strong>-2.4s</strong></li>
+              <li><span>E. Piloto</span><span>mesma volta</span><strong>-0.8s</strong></li>
+              <li class="player-row"><span>Você</span><span>—</span><strong>0.0s</strong></li>
+              <li><span class="rel-lapped">F. Piloto</span><span>você vai dar volta</span><strong>+3.1s</strong></li>
+            </ul>
+          </article>
+          <article class="widget" data-widget="delta" aria-label="Prévia ilustrativa do widget Delta">
+            <header class="widget-head">Delta <span>RACE</span></header>
+            <p class="delta-value gain">−0.284 <small>ganhando</small></p>
+            <div class="delta-bar" aria-hidden="true"><span class="delta-loss"></span><span class="delta-gain"></span><i></i></div>
+            <p class="sectors"><span class="sector sector-best">S1 roxo</span><span class="sector sector-gain">S2 verde</span><span class="sector sector-loss">S3 amarelo</span></p>
+            <p class="widget-note">Comparado à sua melhor volta na mesma pista, carro/categoria e posição.</p>
+          </article>
+          <article class="widget" data-widget="clima" aria-label="Prévia ilustrativa do widget de clima">
+            <header class="widget-head">Clima <span>pista</span></header>
+            <div class="weather-row">
+              <img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/tempo/nublado.png" alt="Ícone de céu nublado usado pelo programa" width="100" height="100" loading="lazy">
+              <div><strong>24 °C</strong><span>ar · nublado</span></div>
+              <img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/tempo/termometro.png" alt="Ícone de termômetro usado pelo programa" width="417" height="496" loading="lazy">
+              <div><strong>31 °C</strong><span>pista</span></div>
+            </div>
+            <p class="widget-note">Ícones reais do widget de clima do programa; valores fictícios.</p>
+          </article>
+        </div>
+        <p class="demo-empty" data-demo-empty hidden>Nenhum widget ligado. Ligue um interruptor acima para ver a prévia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="galeria">
+    <div class="wrap">
+      <p class="eyebrow">Material do programa</p>
+      <h2>Imagens e ícones do SectorFlowOverley</h2>
+      <p class="section-lead">Arquivos reais que acompanham o programa — logo, ícones de clima e pista, badges e marcas dos carros. Não são capturas de tela; são as imagens que o próprio overlay usa nos widgets.</p>
+      <div class="gallery">
+        <figure class="gallery-item gallery-logo"><img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logo/Logo.png" alt="Logo oficial do SectorFlowOverley" width="634" height="556" loading="lazy"><figcaption>Logo oficial</figcaption></figure>
+        <figure class="gallery-item"><img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/tempo/Pista.png" alt="Imagem de trecho de pista usada pelo programa" width="343" height="420" loading="lazy"><figcaption>Pista (clima)</figcaption></figure>
+        <figure class="gallery-item"><img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/tempo/Pista_molhada.png" alt="Placa amarela de pista escorregadia usada para pista molhada" width="500" height="500" loading="lazy"><figcaption>Pista molhada</figcaption></figure>
+        <figure class="gallery-item"><img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/tempo/Chuva.png" alt="Ícone de nuvem de chuva com raio" width="100" height="100" loading="lazy"><figcaption>Chuva</figcaption></figure>
+        <figure class="gallery-item"><img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/tempo/Sol.png" alt="Ícone de sol" width="100" height="100" loading="lazy"><figcaption>Sol</figcaption></figure>
+        <figure class="gallery-item"><img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/tempo/noite.png" alt="Ícone de lua para noite" width="100" height="100" loading="lazy"><figcaption>Noite</figcaption></figure>
+        <figure class="gallery-item"><img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/incos01/cronometro.png" alt="Ícone de cronômetro amarelo" width="300" height="300" loading="lazy"><figcaption>Cronômetro</figcaption></figure>
+        <figure class="gallery-item"><img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/incos01/piloto.png" alt="Ícone branco de capacete de piloto" width="300" height="300" loading="lazy"><figcaption>Piloto</figcaption></figure>
+        <figure class="gallery-item"><img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/badge/Good_Driver.png" alt="Badge azul de bom piloto com sinal de positivo" width="485" height="515" loading="lazy"><figcaption>Badge Good Driver</figcaption></figure>
+      </div>
+      <div class="brand-strip" aria-label="Marcas de carros usadas no Standings">
+        <span>Marcas no Standings:</span>
+        <img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logos/Porsche.png" alt="Logo Porsche" width="100" height="100" loading="lazy">
+        <img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logos/Ferrari.png" alt="Logo Ferrari" width="100" height="100" loading="lazy">
+        <img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logos/BMW.png" alt="Logo BMW" width="100" height="100" loading="lazy">
+        <img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logos/Alpine.png" alt="Logo Alpine" width="100" height="100" loading="lazy">
+        <img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logos/Cadillac.png" alt="Logo Cadillac" width="100" height="100" loading="lazy">
+        <img src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logos/toyota.png" alt="Logo Toyota" width="100" height="100" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tutoriais">
+    <div class="wrap">
+      <p class="eyebrow">Aprenda em vídeo</p>
+      <h2>Tutoriais oficiais</h2>
+      <p class="section-lead">Os vídeos oficiais do projeto, os mesmos indicados nas releases: instalação do zero e configuração completa no Le Mans Ultimate.</p>
+      <div class="tutorial-grid">
+        <a class="tutorial-card" href="https://youtu.be/I0Sa4QWQSQ8" target="_blank" rel="noopener">
+          <span class="play" aria-hidden="true">▶</span>
+          <strong>Tutorial de instalação</strong>
+          <span>Como baixar e instalar o SectorFlowOverley no LMU, passo a passo.</span>
+          <span class="download-cta">Assistir no YouTube →</span>
+        </a>
+        <a class="tutorial-card" href="https://www.youtube.com/watch?v=GE7fUCX6NOY" target="_blank" rel="noopener">
+          <span class="play" aria-hidden="true">▶</span>
+          <strong>Tutorial de configuração</strong>
+          <span>Como configurar os widgets do SectorFlowOverley do seu jeito.</span>
+          <span class="download-cta">Assistir no YouTube →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="download">
     <div class="wrap">
       <p class="eyebrow">Download</p>
       <h2>Baixe o SectorFlowOverley <span data-versao-atual>1.3</span></h2>
@@ -178,7 +309,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <div>
-      <p class="brand footer-brand"><img src="favicon.svg" alt="" width="28" height="28"><span>SectorFlow<strong>Overley</strong></span></p>
+      <p class="brand footer-brand"><img class="brand-logo" src="https://raw.githubusercontent.com/euajoanasilva/SectorFlowOverley/main/images/logo/Logo.png" alt="" width="36" height="32"><span>SectorFlow<strong>Overley</strong></span></p>
       <p class="footer-note">Overlay de telemetria para Le Mans Ultimate. Este projeto não é afiliado, patrocinado ou aprovado pelos responsáveis pelo Le Mans Ultimate.</p>
     </div>
     <nav class="footer-links" aria-label="Links do projeto">
@@ -187,6 +318,8 @@
       <a href="https://www.overtake.gg/downloads/sector-flow-overley.89265/updates" target="_blank" rel="noopener">Overtake</a>
       <a href="https://discord.gg/DjypU6yAEx" target="_blank" rel="noopener">Discord</a>
       <a href="#atualizacoes">Atualizações</a>
+      <a href="#demonstracao">Demonstração</a>
+      <a href="#tutoriais">Tutoriais</a>
     </nav>
   </div>
   <div class="wrap footer-base">© <span id="ano">2026</span> SectorFlowOverley · Site de atualizações do projeto</div>

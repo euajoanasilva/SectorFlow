@@ -82,3 +82,28 @@ async function carregarAtualizacoes() {
 }
 
 carregarAtualizacoes();
+
+// Demonstração interativa de configuração (prévia ilustrativa)
+const demoStage = document.getElementById("demo-stage");
+if (demoStage) {
+  const botoesTema = demoStage.parentElement.querySelectorAll("[data-theme-btn]");
+  botoesTema.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      demoStage.dataset.theme = btn.dataset.themeBtn;
+      botoesTema.forEach((b) => b.setAttribute("aria-checked", String(b === btn)));
+    });
+  });
+  const interruptores = document.querySelectorAll("[data-widget-toggle]");
+  const vazio = demoStage.querySelector("[data-demo-empty]");
+  function atualizarWidgets() {
+    let algumLigado = false;
+    interruptores.forEach((input) => {
+      const widget = demoStage.querySelector('[data-widget="' + input.dataset.widgetToggle + '"]');
+      if (widget) widget.hidden = !input.checked;
+      if (input.checked) algumLigado = true;
+    });
+    if (vazio) vazio.hidden = algumLigado;
+  }
+  interruptores.forEach((input) => input.addEventListener("change", atualizarWidgets));
+  atualizarWidgets();
+}

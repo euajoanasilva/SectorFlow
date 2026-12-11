@@ -8,9 +8,15 @@ Endereço: https://euajoanasilva.github.io/SectorFlow/
 
 ## Arquivos
 
-- `index.html` — página principal (hero, atualizações, recursos, download e instalação).
+- `index.html` — página principal (hero com a logo oficial, atualizações, recursos,
+  demonstração interativa de configuração, galeria de imagens do programa,
+  tutoriais oficiais, download e instalação). As imagens são referenciadas
+  por URL pública do repositório do programa
+  (euajoanasilva/SectorFlowOverley, pasta `images/`), sem cópia binária aqui.
 - `styles.css` — visual dark de sim racing, responsivo para celular e desktop.
-- `script.js` — menu do celular e renderização da lista de atualizações.
+- `script.js` — menu do celular, lista de atualizações e a demonstração
+  interativa (temas reais do programa e interruptores de widgets; prévia
+  ilustrativa, sem dados ao vivo).
 - `atualizacoes.json` — **dados das versões**. É aqui que se adiciona uma
   atualização nova: copie um bloco da lista, troque `versao`, `data`
   (`AAAA-MM-DD`), `titulo`, `resumo` e `destaques`, coloque no topo da lista
