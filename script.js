@@ -1,5 +1,22 @@
 "use strict";
 
+// Links antigos da página única (ex.: /#galeria) levam para a página
+// nova correspondente, para quem guardou ou compartilhou o endereço.
+(function redirecionarAncoraAntiga() {
+  const pagina = window.location.pathname.split("/").pop();
+  if (pagina !== "" && pagina !== "index.html") return;
+  const destinos = {
+    "#atualizacoes": "atualizacoes.html",
+    "#demonstracao": "demonstracao.html",
+    "#galeria": "galeria.html",
+    "#tutoriais": "tutoriais.html",
+    "#download": "download.html",
+    "#instalar": "download.html#instalar",
+  };
+  const destino = destinos[window.location.hash];
+  if (destino) window.location.replace(destino);
+})();
+
 // Menu do celular
 const toggle = document.querySelector(".nav-toggle");
 const nav = document.getElementById("menu");
@@ -36,6 +53,10 @@ function el(tag, classe, texto) {
 
 async function carregarAtualizacoes() {
   const lista = document.getElementById("lista-atualizacoes");
+  // A lista só existe na página de atualizações; nas outras, só a
+  // versão atual (data-versao-atual) é atualizada a partir do JSON.
+  const temVersaoNaPagina = document.querySelector("[data-versao-atual]");
+  if (!lista && !temVersaoNaPagina) return;
   try {
     const resp = await fetch("atualizacoes.json", { cache: "no-cache" });
     if (!resp.ok) throw new Error("HTTP " + resp.status);
@@ -47,6 +68,7 @@ async function carregarAtualizacoes() {
       });
     }
 
+    if (!lista) return;
     lista.replaceChildren();
     dados.atualizacoes.forEach((item, indice) => {
       const artigo = el("article", "update");
@@ -69,6 +91,7 @@ async function carregarAtualizacoes() {
       lista.append(artigo);
     });
   } catch (erro) {
+    if (!lista) return;
     lista.replaceChildren();
     const aviso = el("p", "notice");
     aviso.append("Não foi possível carregar a lista de atualizações agora. Veja o histórico completo nas ");

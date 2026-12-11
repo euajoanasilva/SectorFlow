@@ -297,3 +297,38 @@ h3{font-size:1.12rem;margin:0 0 10px}
   .widget-table th:nth-child(4),.widget-table td:nth-child(4){display:none}
 }
 @media (prefers-reduced-motion:reduce){.pos-block{transition:none}}
+
+/* Site em várias páginas: menu, títulos e cards de navegação */
+.nav a.nav-active{color:#02141f;background:linear-gradient(135deg,var(--cyan),var(--blue));font-weight:800}
+.page-title{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;margin:0 0 14px}
+.card-link{display:flex;flex-direction:column;text-decoration:none;color:var(--text)}
+.card-link p{flex:1}
+@media (max-width:1100px){.nav a{padding:8px 9px;font-size:.95rem}}
+
+/* Imagens reais das releases */
+.shot-group-title{font-size:1.35rem;margin:0 0 6px}
+.shot-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.shot-item{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.shot-item>a{display:block;background:#04090f}
+.shot-item img{width:100%;height:auto;display:block;aspect-ratio:16/10;object-fit:contain}
+.shot-item figcaption{padding:14px 18px 16px;display:flex;flex-direction:column;gap:4px}
+.shot-item figcaption strong{font-size:1rem}
+.shot-item figcaption span{color:var(--muted);font-size:.88rem}
+@media (max-width:900px){.shot-grid{grid-template-columns:1fr}}
+
+/* Mini tutorial guiado */
+.mini-steps{display:grid;gap:18px}
+.mini-step{display:grid;grid-template-columns:52px 1fr;gap:18px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.mini-step-num{margin:0;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:1.15rem;color:#02141f;background:linear-gradient(135deg,var(--cyan),var(--blue))}
+.mini-step h3{margin:6px 0 8px}
+.mini-step p{color:var(--muted);margin:0 0 12px;max-width:46rem}
+.mini-step p:last-child{margin-bottom:0}
+.mini-step strong{color:var(--text)}
+.mini-step img{max-width:640px;width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+@media (max-width:640px){.mini-step{grid-template-columns:1fr;padding:20px}}
+
+/* Termos de Serviço */
+.termos{max-width:calc(46rem + 40px)}
+.termos h2{font-size:1.35rem;margin:34px 0 10px}
+.termos p{color:var(--muted);margin:0 0 14px}
+.termos strong{color:var(--text)}

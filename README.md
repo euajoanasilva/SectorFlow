@@ -1,38 +1,69 @@
 # Site do SectorFlowOverley
 
-Site estático de atualizações do **SectorFlowOverley**, overlay de telemetria
-para Le Mans Ultimate no Windows. Publicado com GitHub Pages a partir deste
+Site estático do **SectorFlowOverley**, overlay de telemetria para
+Le Mans Ultimate no Windows. Publicado com GitHub Pages a partir deste
 repositório, na branch `main`, raiz.
 
 Endereço: https://euajoanasilva.github.io/SectorFlow/
 
-## Arquivos
+## Páginas
 
-- `index.html` — página principal (hero com a logo oficial, atualizações, recursos,
-  demonstração interativa de configuração, galeria de imagens do programa,
-  tutoriais oficiais, download e instalação). As imagens são referenciadas
-  por URL pública do repositório do programa
-  (euajoanasilva/SectorFlowOverley, pasta `images/`), sem cópia binária aqui.
-- `styles.css` — visual dark de sim racing, responsivo para celular e desktop.
-- `script.js` — menu do celular, lista de atualizações e a demonstração
-  interativa (temas reais do programa e interruptores de widgets; prévia
-  ilustrativa, sem dados ao vivo).
+Cada item do menu carrega a sua própria página:
+
+- `index.html` — página inicial (hero com a logo oficial, versão atual,
+  recursos e links para as outras páginas). Links antigos com âncora
+  (`#galeria`, `#demonstracao`, `#tutoriais` etc.) são redirecionados
+  pelo `script.js` para a página nova correspondente.
+- `atualizacoes.html` — linha do tempo de versões, a partir de
+  `atualizacoes.json`.
+- `demonstracao.html` — demonstração interativa de configuração
+  (“Teste aqui mesmo”): temas reais do programa, interruptores de
+  widgets, logos das marcas e simulação de troca de posição. Prévia
+  ilustrativa, sem dados ao vivo.
+- `galeria.html` — imagens e ícones do programa separados por badges,
+  clima, bandeiras e marcas de carros por categoria (marca repetida em
+  cada categoria dela; sem LMGT4 nem Porsche Cup, que não existem).
+- `imagens-reais.html` — capturas de tela reais do programa e das telas
+  de edição, tiradas das notas das releases oficiais
+  (RomarioSantos-Oficial/SectorFlowOverley), referenciadas pelas URLs
+  estáveis `github.com/user-attachments/assets/...` das releases.
+- `tutoriais.html` — mini tutorial guiado de instalação e configuração
+  com capturas reais, e os vídeos oficiais do projeto.
+- `download.html` — download pelas páginas oficiais, requisitos e como
+  instalar e atualizar.
+- `termos.html` — Termos de Serviço.
+- `404.html` — página de erro.
+
+As imagens do programa são referenciadas por URL pública (repositório
+euajoanasilva/SectorFlowOverley, pasta `images/`, e capturas das
+releases oficiais), sem cópia binária aqui: o envio pelo conector do
+GitHub aceita só arquivos de texto UTF-8.
+
+## Arquivos de apoio
+
+- `styles.css` — visual dark de sim racing, responsivo para celular e
+  desktop, compartilhado por todas as páginas.
+- `script.js` — redirecionamento das âncoras antigas, menu do celular,
+  lista de atualizações, versão atual e a demonstração interativa.
 - `atualizacoes.json` — **dados das versões**. É aqui que se adiciona uma
   atualização nova: copie um bloco da lista, troque `versao`, `data`
-  (`AAAA-MM-DD`), `titulo`, `resumo` e `destaques`, coloque no topo da lista
-  e atualize `versaoAtual`. O site inteiro passa a mostrar a versão nova.
+  (`AAAA-MM-DD`), `titulo`, `resumo` e `destaques`, coloque no topo da
+  lista e atualize `versaoAtual`. O site inteiro passa a mostrar a
+  versão nova.
 - `favicon.svg` — ícone do site.
 
 Sem dependências nem etapa de build: é só HTML, CSS e JavaScript puro.
+O site não usa cookies, analytics nem rastreamento.
 
 ## Cache do CSS/JS (importante)
 
-O `index.html` e o `404.html` referenciam `styles.css?v=AAAAMMDD-N` e
-`script.js?v=AAAAMMDD-N`. **Ao mudar `styles.css` ou `script.js`, suba esse
-número de versão** nas referências (data da mudança + contador do dia, ex.:
-`?v=20261211-2` → `?v=20261211-3`). Sem isso, o navegador dos visitantes pode
-continuar usando o CSS/JS antigo em cache com o HTML novo, e a página aparece
-quebrada (foi o que aconteceu com a seção de demonstração em 11/12/2026).
+Todas as páginas e o `404.html` referenciam `styles.css?v=AAAAMMDD-N` e
+`script.js?v=AAAAMMDD-N`. **Ao mudar `styles.css` ou `script.js`, suba
+esse número de versão em todas as páginas** (data da mudança + contador
+do dia, ex.: `?v=20261211-4` → `?v=20261211-5`). Sem isso, o navegador
+dos visitantes pode continuar usando o CSS/JS antigo em cache com o
+HTML novo, e a página aparece quebrada (foi o que aconteceu com a seção
+de demonstração em 11/12/2026).
 
 ## Links oficiais do projeto
 
