@@ -25,6 +25,15 @@ Endereço: https://euajoanasilva.github.io/SectorFlow/
 
 Sem dependências nem etapa de build: é só HTML, CSS e JavaScript puro.
 
+## Cache do CSS/JS (importante)
+
+O `index.html` e o `404.html` referenciam `styles.css?v=AAAAMMDD-N` e
+`script.js?v=AAAAMMDD-N`. **Ao mudar `styles.css` ou `script.js`, suba esse
+número de versão** nas referências (data da mudança + contador do dia, ex.:
+`?v=20261211-2` → `?v=20261211-3`). Sem isso, o navegador dos visitantes pode
+continuar usando o CSS/JS antigo em cache com o HTML novo, e a página aparece
+quebrada (foi o que aconteceu com a seção de demonstração em 11/12/2026).
+
 ## Links oficiais do projeto
 
 - Repositório principal: https://github.com/RomarioSantos-Oficial/SectorFlowOverley
