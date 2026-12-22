@@ -1,1 +1,96 @@
-{"atualizacoes":[{"data":"2026-12-11","destaques":["Visual novo e uniforme em todos os widgets e editores, com quatro temas para escolher e Alto contraste como padrão. Trocar o tema repinta tudo na hora, sem apagar o layout salvo.","Menu inicial reorganizado e responsivo, com presets Treino, Corrida, Streamer e Minimalista, e aviso de atualização no rodapé ao abrir o programa.","Standings e Relative com larguras de coluna reais do editor, animação de troca de posição, aba Pit própria e categorias corrigidas em todos os widgets.","Delta comparado com a sua melhor volta na mesma pista, mesmo carro/categoria e mesma posição da pista, pelo método do TinyPedal. Cada parte do Delta é opcional e independente.","Mapa com pista pré-renderizada e carros suaves na cor da categoria, bandeira azul só com o sinal oficial do jogo e radar mais preciso.","Compartilhamento de rede para OBS e celular com QR code, link direto de cada widget e proteção para streamer que esconde o setup na garagem.","Telemetria com linhas dos pedais visíveis em 0% e 100%, TC em amarelo e ABS em laranja no histórico, sem piscar.","Otimização de CPU e RAM sem tirar funcionalidades, instalador mais enxuto e traduções completas nos 8 idiomas."],"resumo":"Visual novo, menu reorganizado, cálculos e bandeiras mais precisos, compartilhamento de rede para transmissão, programa mais leve e uma grande rodada de correções. As configurações e o layout de quem já usa o programa são preservados na atualização.","titulo":"Profissionalização completa","versao":"1.3"},{"data":null,"destaques":["Temas uniformes com Alto contraste como padrão e seletor no menu.","Limpeza do repositório, licença incluída e testes automáticos (CI)."],"resumo":"Atualização do pacote do aplicativo para Windows.","titulo":"Temas uniformes e pacote atualizado","versao":"1.2.1"},{"data":"2026-11-27","destaques":["Telemetria redesenhada como painel de corrida compacto, com direção, pedais, gráficos, RPM e indicadores.","Delta com registros de volta independentes para cada classe e modelo de carro.","Mapa com movimento mais suave, posicionamento pela distância na pista e marcadores personalizáveis.","Standings mantém todas as classes visíveis em layouts compactos e Relative esconde carros na garagem ou DNF."],"resumo":"Painel de telemetria compacto, delta com registros por classe e modelo, e mapa com movimento mais suave.","titulo":"Telemetria redesenhada e mapa mais suave","versao":"1.2"},{"data":"2026-11-20","destaques":["Arquivo local de voltas, com sincronização opcional na nuvem e rankings online.","Radares de bandeira melhorados, com janela de detecção da bandeira azul configurável.","Geometria, responsividade e estabilidade melhores nos widgets, incluindo o Driver Panel."],"resumo":"Arquivo local de voltas e melhorias nos radares de bandeira e na estabilidade dos widgets.","titulo":"Arquivo de voltas e radares de bandeira","versao":"1.1"},{"data":"2026-10-20","destaques":["Catálogo de carros do LMU atualizado com modelos recentes.","Mapas criados e salvos depois de uma volta completa e válida, evitando desenhos incorretos.","Rodapé com links de Discord e atualizações, mostrando se o LMU está ativo ou desconectado.","Otimizações de desempenho e fluidez nos widgets, no mapa e na interface."],"resumo":"Melhorias visuais, correções de estabilidade e novos recursos para acompanhar a corrida no Le Mans Ultimate.","titulo":"Primeira versão pública","versao":"1.0"}],"versaoAtual":"1.3"}
+{
+  "versaoAtual": "1.4",
+  "atualizacoes": [
+    {
+      "versao": "1.4",
+      "data": "2026-12-22",
+      "titulo": "Perfis automáticos, relatório pós-corrida e compartilhamento por widget",
+      "resumo": "Atualização com tudo o que foi feito em 22/12/2026: perfis automáticos por carro e pista, relatório pós-corrida, compartilhamento separado para rede e OBS local, ícone novo do programa e uma rodada de correções nos widgets.",
+      "destaques": [
+        "Perfis automáticos: preset unido ao perfil, presets próprios que você pode criar, duplicar, renomear e excluir, e regra automática por carro e pista — cada preset com seus overlays e posições, e o geral como padrão.",
+        "Relatório pós-corrida em aba própria, antes de Voltas, configurável na própria aba. Em Voltas, botão Excluir ao lado de cada volta, sem rolar até o fim.",
+        "Compartilhamento separado por widget: rede (celular ou outro PC, até 30 quadros por segundo) e local (OBS no mesmo PC, até 120), cada um com sua chave e seu link, senha opcional e ajuda sem expor dados da sua rede.",
+        "Widget ativado entra sozinho no menu de compartilhamento e segue sua regra de exibição também no OBS/celular — por exemplo, Battery em carro sem bateria não aparece. Se o servidor de compartilhamento cair, ele religa sozinho.",
+        "Ícone novo do programa: símbolo branco, com fundo escuro e bordas arredondadas no atalho, executável, instalador e bandeja; na barra de tarefas, só o símbolo branco transparente.",
+        "Célula de pit com volta e tempo lado a lado, sem alternar; fim do DNF falso ao cruzar a linha e ir ao box; badge maior com tamanho editável; estado da pista Dry/Damp/Wet unificado no Standings, Relative e Delta.",
+        "Flags refinadas, animação de troca de posição em escadinha no Standings, salvamento automático do layout ao arrastar os widgets e compartilhamento sem fundo preto no OBS.",
+        "Proteção para streamer continua ativa assistindo o companheiro pelo monitor em endurance, e o cronômetro de pit dos outros continua contando enquanto você está no box.",
+        "Posições atuais dos widgets como padrão de primeira instalação."
+      ]
+    },
+    {
+      "versao": "1.3.2 Hotfix",
+      "data": "2026-12-13",
+      "titulo": "Consolidação da profissionalização",
+      "resumo": "Versão publicada nas releases oficiais com as notas completas da linha 1.3: visual novo, menu reorganizado, proteção para streamer, compartilhamento de rede e otimização de CPU e RAM.",
+      "destaques": [
+        "Proteção para streamer no compartilhamento: na garagem, a tela compartilhada mostra só a imagem escolhida, escondendo o setup da transmissão.",
+        "Aviso de atualização no rodapé ao abrir o programa, verificando GitHub e Overtake.",
+        "Aba Pit própria no editor do Standings/Relative e cada parte do Delta podendo ser mostrada ou escondida separadamente.",
+        "Temas uniformes com Alto contraste como padrão, menu reorganizado e traduções completas nos 8 idiomas.",
+        "Instalador mais enxuto, sem cerca de 205 MB de partes não usadas, com hashes SHA256 do instalador e do ZIP portátil."
+      ]
+    },
+    {
+      "data": "2026-12-11",
+      "destaques": [
+        "Visual novo e uniforme em todos os widgets e editores, com quatro temas para escolher e Alto contraste como padrão. Trocar o tema repinta tudo na hora, sem apagar o layout salvo.",
+        "Menu inicial reorganizado e responsivo, com presets Treino, Corrida, Streamer e Minimalista, e aviso de atualização no rodapé ao abrir o programa.",
+        "Standings e Relative com larguras de coluna reais do editor, animação de troca de posição, aba Pit própria e categorias corrigidas em todos os widgets.",
+        "Delta comparado com a sua melhor volta na mesma pista, mesmo carro/categoria e mesma posição da pista, pelo método do TinyPedal. Cada parte do Delta é opcional e independente.",
+        "Mapa com pista pré-renderizada e carros suaves na cor da categoria, bandeira azul só com o sinal oficial do jogo e radar mais preciso.",
+        "Compartilhamento de rede para OBS e celular com QR code, link direto de cada widget e proteção para streamer que esconde o setup na garagem.",
+        "Telemetria com linhas dos pedais visíveis em 0% e 100%, TC em amarelo e ABS em laranja no histórico, sem piscar.",
+        "Otimização de CPU e RAM sem tirar funcionalidades, instalador mais enxuto e traduções completas nos 8 idiomas."
+      ],
+      "resumo": "Visual novo, menu reorganizado, cálculos e bandeiras mais precisos, compartilhamento de rede para transmissão, programa mais leve e uma grande rodada de correções. As configurações e o layout de quem já usa o programa são preservados na atualização.",
+      "titulo": "Profissionalização completa",
+      "versao": "1.3"
+    },
+    {
+      "data": null,
+      "destaques": [
+        "Temas uniformes com Alto contraste como padrão e seletor no menu.",
+        "Limpeza do repositório, licença incluída e testes automáticos (CI)."
+      ],
+      "resumo": "Atualização do pacote do aplicativo para Windows.",
+      "titulo": "Temas uniformes e pacote atualizado",
+      "versao": "1.2.1"
+    },
+    {
+      "data": "2026-11-27",
+      "destaques": [
+        "Telemetria redesenhada como painel de corrida compacto, com direção, pedais, gráficos, RPM e indicadores.",
+        "Delta com registros de volta independentes para cada classe e modelo de carro.",
+        "Mapa com movimento mais suave, posicionamento pela distância na pista e marcadores personalizáveis.",
+        "Standings mantém todas as classes visíveis em layouts compactos e Relative esconde carros na garagem ou DNF."
+      ],
+      "resumo": "Painel de telemetria compacto, delta com registros por classe e modelo, e mapa com movimento mais suave.",
+      "titulo": "Telemetria redesenhada e mapa mais suave",
+      "versao": "1.2"
+    },
+    {
+      "data": "2026-11-20",
+      "destaques": [
+        "Arquivo local de voltas, com sincronização opcional na nuvem e rankings online.",
+        "Radares de bandeira melhorados, com janela de detecção da bandeira azul configurável.",
+        "Geometria, responsividade e estabilidade melhores nos widgets, incluindo o Driver Panel."
+      ],
+      "resumo": "Arquivo local de voltas e melhorias nos radares de bandeira e na estabilidade dos widgets.",
+      "titulo": "Arquivo de voltas e radares de bandeira",
+      "versao": "1.1"
+    },
+    {
+      "data": "2026-10-20",
+      "destaques": [
+        "Catálogo de carros do LMU atualizado com modelos recentes.",
+        "Mapas criados e salvos depois de uma volta completa e válida, evitando desenhos incorretos.",
+        "Rodapé com links de Discord e atualizações, mostrando se o LMU está ativo ou desconectado.",
+        "Otimizações de desempenho e fluidez nos widgets, no mapa e na interface."
+      ],
+      "resumo": "Melhorias visuais, correções de estabilidade e novos recursos para acompanhar a corrida no Le Mans Ultimate.",
+      "titulo": "Primeira versão pública",
+      "versao": "1.0"
+    }
+  ]
+}
